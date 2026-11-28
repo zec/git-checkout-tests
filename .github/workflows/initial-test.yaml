@@ -1,0 +1,14 @@
+# Copyright (c) 2026 Zachary Catlin and contributors.
+# SPDX-License-Identifier: MIT
+
+name: Early test of action
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  xyzzy:
+    runs-on: ubuntu-slim
+    steps:
+      - name: Run the action
+        uses: zec/git-checkout@main
