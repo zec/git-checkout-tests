@@ -9,4 +9,4 @@ jobs:
     runs-on: codeberg-tiny
     steps:
       - name: Run the action
-        uses: zec/git-checkout@main
+        uses: https://codeberg.org/zec/git-checkout@main
